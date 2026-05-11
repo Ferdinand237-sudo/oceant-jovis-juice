@@ -1,0 +1,20 @@
+# Fichiers sensibles
+install.php
+*.log
+
+# Dossier uploads (images produits)
+uploads/*
+!uploads/.gitkeep
+
+# Fichiers de configuration locaux
+includes/db-local.php
+
+# Fichiers temporaires
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Dossiers système
+node_modules/
+vendor/
